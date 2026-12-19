@@ -1,6 +1,19 @@
 # Pedidos360
 
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-3.x-231F20?style=flat&logo=apachekafka&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?style=flat&logo=docker&logoColor=white)
+![LocalStack](https://img.shields.io/badge/LocalStack-SNS%2FSQS-FF9900?style=flat&logo=amazonaws&logoColor=white)
+![React](https://img.shields.io/badge/React-19-61DAFB?style=flat&logo=react&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-18+-339933?style=flat&logo=node.js&logoColor=white)
+![License](https://img.shields.io/badge/license-MIT-green?style=flat)
+
 ### Plataforma de pedidos con arquitectura orientada a eventos
+
+> 🏗️ **Parte del ecosistema Pedidos360.** Este repositorio aporta la capa de
+> **mensajería asíncrona** (Kafka) a la plataforma completa:
+> - [pedidos360-frontend](https://github.com/danibhern/pedidos360-frontend) — SPA React que consume los indicadores
+> - [pedidos360-api](https://github.com/danibhern/pedidos360-api) — API REST (Lambda + DynamoDB)
+> - [pedidos360-kafka](https://github.com/danibhern/pedidos360-kafka) — **este repo**, eventos y reportería
 
 Pedidos360 es un proyecto que integra una aplicación de pedidos con un flujo asíncrono de mensajería para reportería y auditoría.
 
